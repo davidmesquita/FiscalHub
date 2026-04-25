@@ -47,9 +47,9 @@ class DashboardSummaryService
   def monthly_trend(invoices)
     invoices
       .where("issued_on >= ?", 6.months.ago.beginning_of_month)
-      .group_by_month(:issued_on, format: "%Y-%m")
+      .group(Arel.sql("DATE_TRUNC('month', issued_on)"))
       .pluck(
-        Arel.sql("TO_CHAR(issued_on, 'YYYY-MM')"),
+        Arel.sql("TO_CHAR(DATE_TRUNC('month', issued_on), 'YYYY-MM')"),
         Arel.sql("COUNT(*)"),
         Arel.sql("SUM(CASE WHEN status = 'valid' THEN 1 ELSE 0 END)"),
         Arel.sql("SUM(total_amount)")
