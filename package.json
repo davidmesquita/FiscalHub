@@ -1,0 +1,10 @@
+{
+  "name": "fiscalhub-e2e",
+  "private": true,
+  "scripts": {
+    "cypress:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}

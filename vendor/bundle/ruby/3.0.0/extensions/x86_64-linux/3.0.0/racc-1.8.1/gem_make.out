@@ -1,0 +1,15 @@
+current directory: /home/david/tax_simulator/vendor/bundle/ruby/3.0.0/gems/racc-1.8.1/ext/racc/cparse
+/home/david/.asdf/installs/ruby/3.0.6/bin/ruby -I /home/david/.asdf/installs/ruby/3.0.6/lib/ruby/3.0.0 -r ./siteconf20260424-16423-m0lafn.rb extconf.rb
+creating Makefile
+
+current directory: /home/david/tax_simulator/vendor/bundle/ruby/3.0.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= clean
+
+current directory: /home/david/tax_simulator/vendor/bundle/ruby/3.0.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\=
+compiling cparse.c
+linking shared-object racc/cparse.so
+
+current directory: /home/david/tax_simulator/vendor/bundle/ruby/3.0.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= install
+/usr/bin/install -c -m 0755 cparse.so ./.gem.20260424-16423-6ls84z/racc

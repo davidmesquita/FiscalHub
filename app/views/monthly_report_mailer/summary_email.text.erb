@@ -1,0 +1,10 @@
+Relatorio mensal FiscalHub
+
+Empresa: <%= @monthly_report.company.name %>
+Mes de referencia: <%= @monthly_report.reference_month.strftime('%m/%Y') %>
+Total de notas: <%= @monthly_report.total_invoices %>
+Notas conformes: <%= @monthly_report.compliant_invoices %>
+Valor total: <%= @monthly_report.total_amount %>
+Valor em risco: <%= @monthly_report.risk_amount %>
+
+O CSV consolidado segue em anexo.
